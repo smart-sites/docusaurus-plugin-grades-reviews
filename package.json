@@ -1,0 +1,63 @@
+{
+  "name": "docusaurus-plugin-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Docusaurus: a plugin with a GradesReviews theme component that shows your Google reviews and reviews from other sites with a Grades.com review widget in pages and MDX.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/integrations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/docusaurus-plugin-grades-reviews.git"
+  },
+  "bugs": "https://github.com/smart-sites/docusaurus-plugin-grades-reviews/issues",
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "mdx",
+    "react",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "theme.d.ts",
+    "widget.js",
+    "theme",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:fixture": "docusaurus build fixture"
+  },
+  "peerDependencies": {
+    "@docusaurus/core": ">=3.0.0",
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/plugin-content-pages": "^3.10.2",
+    "@docusaurus/types": "^3.10.2",
+    "jsdom": "^26.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "grades-docusaurus-fixture",
+  "private": true,
+  "description": "Uses @docusaurus/core, react and react-dom from the repository root (no install needed here)."
+}
